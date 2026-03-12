@@ -40,12 +40,10 @@
                       │  Vector   │
                       │  Database │
                       └───────────┘
-
 ---
 
 ## Project Structure
 
-```
 doc-qa-system/
 │
 ├── app/
@@ -72,5 +70,6 @@ doc-qa-system/
 ├── Dockerfile
 ├── docker-entrypoint.sh
 └── README.md
+---
 
 MIT License – free to use, modify, and distribute.
