@@ -1,0 +1,42 @@
+# ──────────────────────────────────────────────
+# Intelligent Document QA System – Requirements
+# ──────────────────────────────────────────────
+
+# Web Framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+
+# Data validation
+pydantic==2.7.1
+
+# HTTP client (used by Streamlit frontend)
+requests==2.32.2
+
+# Frontend
+streamlit==1.35.0
+
+# ── OCR & PDF ─────────────────────────────────
+pytesseract==0.3.10
+Pillow==10.3.0
+pdfplumber==0.11.1
+PyMuPDF==1.24.4          # fitz – PDF → image for scanned PDFs
+
+# ── NLP / ML ──────────────────────────────────
+transformers==4.41.2
+torch==2.3.0              # CPU build; use torch==2.3.0+cu118 for CUDA
+sentencepiece==0.2.0      # required by Flan-T5 tokenizer
+sacremoses==0.1.1
+
+# ── Embeddings ────────────────────────────────
+sentence-transformers==3.0.1
+
+# ── Vector Database ───────────────────────────
+faiss-cpu==1.8.0          # swap for faiss-gpu if CUDA available
+
+# ── Text Splitting ────────────────────────────
+langchain==0.2.5
+langchain-community==0.2.5
+
+# ── Utilities ─────────────────────────────────
+python-multipart==0.0.9   # FastAPI file uploads
+numpy==1.26.4
